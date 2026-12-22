@@ -44,5 +44,9 @@
 # print(is_multiple(24, 6))   
 # print(is_multiple(7, 2))    
 
-func = lambda a: a % 4 == 0 or(a % 100 == 0 and a % 400 == 0)
-print(func(2024))
+# func = lambda a: a % 4 == 0 or(a % 100 == 0 and a % 400 == 0)
+# print(func(2024))
+
+
+max_of_three = lambda a, b, c: max(a, b, c)
+print(max_of_three(10, 25, 17))  
