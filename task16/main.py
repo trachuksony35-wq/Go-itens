@@ -35,11 +35,6 @@ numbers = [-7, 5, 9, -10, -150, 65]
 
 # print(numbers)
 
-
-
-
-
-
 # strings = ["Hello", "Horld", "pYthOn", "iS", "aWesoMe"]
 # new_strings = list(map(lambda s: s.upper(), strings))
 # print(new_strings)
@@ -66,19 +61,61 @@ numbers = [-7, 5, 9, -10, -150, 65]
 
 # print(new_numbers)
 
-# numbers = [1, -1, 2, -2, 3, -3]
-# result = list(map(lambda x: x ** 2, filter(lambda x: x > 0, numbers)))
-# print(result)  
+
+# inter_products = products_1 & products_2
+# inter_products = products_1.intersection(products_2)
+
+# dif_products = products_1.difference(products_2)
+
+# print(all_products)
+# print(uniq_products)
+# print(inter_products)
+# print(dif_products)
 
 
-# words = ["hello", "world", "python", "programming"]
-# result = list(map(lambda s: len(s), words))
-# print(result)  
+# my_set = set(["Сіль", "Цукор", "Шпроти", "Картопля"])
+# my_set.add("Хліб")
+# my_set.remove("Цукор")
+# my_set.discard("Молоко")
+# print(my_set)
 
 
-# words = ["Anna", "level", "Python", "Radar", "hello"]
-# lower_words = map(lambda s: s.lower(), words)
-# palindromes = list(filter(lambda s: s == s[::-1], lower_words))
+# clients_a = {"Олександр", "Артем", "Дмитро", "Максим"}
+# clients_b = {"Артем", "Матвій", "Єгор", "Дмитро"}
 
-# print(palindromes)  
 
+# clients_a = {"Олександр", "Артем", "Дмитро", "Максим"}
+# clients_b = {"Артем", "Матвій", "Єгор", "Дмитро"}
+# all_clients = clients_a | clients_b
+# print(all_clients)
+
+
+#hometask
+celsius = [-300, 0, 15, 25, 36.6, 100]
+
+valid_celsius = filter(lambda c: c >= -273.15, celsius)
+fahrenheit = list(map(lambda c: round(c * 1.8 + 32, 1), valid_celsius))
+print(fahrenheit)  
+#2
+numbers = [1, 2, 3, 4, 5, 6, 7, 8]
+
+even_numbers = filter(lambda x: x % 2 == 0, numbers)
+squares = list(map(lambda x: x ** 2, even_numbers))
+print(squares)  
+
+#3
+sentence = "Python is a great programming language"
+
+words = sentence.split()
+word_lengths = list(map(len, words))
+print(word_lengths)
+
+
+#4
+names = ["Anna", "John", "Anna", "Kate", "Alex", "John"]
+
+
+unique_names = filter(lambda name: names.count(name) == 1, names)
+full_names = list(map(lambda name: f"{name} Smith", unique_names))
+
+print(full_names)  
